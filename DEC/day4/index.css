@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    border: 1px solid red;
+
+}
+.hex-col{
+    color: #ff0000;
+    border-color: #00ff00;
+    border: 5px solid #0000ff;
+}
+.rgb-col{
+    color:rgb(252,219,0);
+
+}
+
+.rgb-col{
+    background-color: rgb(252,186,);
+}
+#container{
+    border:1px solid red;
+    height: 400px;
+    background-color: aquamarine;
+    background-image: url("./download.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: top;
+    background-position: bottom;
+    background-position: left;
+    background-position: right;*/
+    background-position: center; 
+    overflow: auto;
+    /* background-attachment: locl;*/
+    background-attachment: scroll;
+    
+    
+}
+#gradient-col{
+height: 400px;
+
+background: linear-gradient(to right,red,blue,green);
+background: linear-gradient(60deg,red,blue,green);
+}
+
+
+#gradient-circle{
+    height: 400px;
+    background: radial-gradient(red,blue,yellow,green);
+
+    
+    }
+
+    #gradient-conic{
+        height: 400px;
+        background: conic-gradient(red,blue,yellow,green);
+    }
+   .font-text-line p  {
+  background-color: aqua;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: xx-large;
+  font-style: italic;
+  font-weight: bolder;
+}
+.font-text-line p:nth-child(2){
+  /*  text-align: left; */
+  /*text-align:right;*/
+  text-align: center
+  line-height: 100px;
+  letter-spacing: 10px;
+  
+
+
+
+   }

@@ -1,0 +1,31 @@
+*{
+margin:0;
+padding:0;
+}
+h1{
+border:1px solid red;
+height: 400vh;
+background:red;
+background-image:url("./image.png");
+background-repeat:no-repeat;
+background-position:top;
+bakground:linear-gradient()
+    
+}
+
+#container h1{
+    color:blue;
+    text-align:center;
+    front-size:10px;
+}
+#container h1{
+    color:blue;
+    text-align:center;
+}
+#container h1{
+    color:blue;
+    text-align:center;
+}
+
+
+
